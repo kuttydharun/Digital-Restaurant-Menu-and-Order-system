@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>JD Restaurant</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body{
+            margin:0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #ffeb3b, #ffc107);
+        }
+
+       
+        ul{
+            list-style:none;
+            margin:0;
+            padding:15px;
+            background-color:#1a237e;
+            overflow:hidden;
+        }
+        li{
+            float:left;
+        }
+        li a{
+            color:white;
+            text-decoration:none;
+            padding:15px 25px;
+            font-size:20px;
+        }
+        li a:hover{
+            background:black;
+        }
+
+        h1{
+            text-align:center;
+            color:darkred;
+            text-shadow:3px 3px 6px black;
+            text-decoration:underline;
+        }
+
+        p{
+            font-size:18px;
+            text-align:center;
+        }
+
+       video{
+    width:90%;
+    max-width:1000px;
+    height:300px;
+    border-radius:20px;
+    box-shadow:0 10px 20px rgba(0,0,0,0.5);
+    object-fit:cover;
+}
+fieldset.menu{
+            margin:30px;
+            padding:20px;
+            background:#fff3cd;
+            border-radius:20px;
+            display:grid;
+            grid-template-columns:auto auto auto auto auto;
+            gap:25px;
+        }
+
+        legend{
+            font-size:28px;
+            color:blue;
+            text-align:center;
+            padding:10px;
+        }
+
+        .menu div{
+            background:white;
+            padding:15px;
+            border-radius:15px;
+            text-align:center;
+            box-shadow:0 5px 15px rgba(0,0,0,0.3);
+            cursor:pointer;
+            transition:0.3s;
+        }
+
+        .menu div:hover{
+            transform:scale(1.05);
+            box-shadow:0 10px 25px rgba(0,0,0,0.5);
+        }
+
+    
+        .imagedata{
+            width:150px;
+            height:150px;
+            border-radius:50%;
+            object-fit:cover;
+            display:block;
+            margin:10px auto;
+           
+        }
+
+     
+        form{
+            background:white;
+            width:350px;
+            padding:25px;
+            border-radius:20px;
+            box-shadow:0 5px 20px rgba(0,0,0,0.4);
+            margin-bottom:40px;
+        }
+
+        input, textarea{
+            width:100%;
+            padding:10px;
+            margin-top:10px;
+            border-radius:8px;
+            border:2px solid black;
+        }
+
+        input[type=submit]{
+            background:green;
+            color:white;
+            font-size:18px;
+            cursor:pointer;
+        }
+
+        input[type=submit]:hover{
+            background:darkgreen;
+        }
+    </style>
+</head>
+
+<body>
+
+<ul>
+    <li><a href="file:///C:/Users/LENOVO/OneDrive/Desktop/html/project.html">HOME</a></li>
+    <li><a href="file:///C:/Users/LENOVO/OneDrive/Desktop/html/zomoto.html">Zomato</a></li>
+    <li><a href="file:///C:/Users/LENOVO/OneDrive/Desktop/html/blinkit.html">Blinkit</a></li>
+    <li><a href="file:///C:/Users/LENOVO/OneDrive/Desktop/html/zepto.html">Zepto</a></li>
+    <li><a href="file:///C:/Users/LENOVO/OneDrive/Desktop/html/KFC.html">KFC</a></li>
+</ul>
+
+<h1><i>J.D. RESTAURANT</i></h1>
+<p>Healthy food gives energy, improves immunity and keeps us active.</p>
+
+<center>
+    <video width="90%" height="300" autoplay muted loop>
+        <source src="Restaurent/res.video/restaurent.mp4" type="video/mp4">
+    </video>
+</center>
+
+<!-- MENU -->
+<fieldset class="menu">
+    <legend>Menu Card</legend>
+
+    <div>
+        <b>Pizza</b>
+        <img class="imagedata" src="Restaurent/Food images/pizza.jpg">
+        ₹180
+    </div>
+
+    <div>
+        <b>Burger</b>
+        <img class="imagedata" src="Restaurent/Food images/burger.jpg">
+        ₹190
+    </div>
+
+    <div>
+        <b>French Fries</b>
+        <img class="imagedata" src="Restaurent/Food images/french fries.jpg">
+        ₹120
+    </div>
+
+    <div>
+        <b>Paani Poori</b>
+        <img class="imagedata" src="Restaurent/Food images/paani poori.png">
+        ₹60
+    </div>
+
+    <div>
+        <b>Chicken Biriyani</b>
+        <img class="imagedata" src="Restaurent/Food images/chicken biriyani.webp">
+        ₹210
+    </div>
+
+    <div>
+        <b>Masala Dosa</b>
+        <img class="imagedata" src="Restaurent/Food images/Masala dosa.jpg">
+        ₹120
+    </div>
+
+    <div>
+        <b>Fish Fry</b>
+        <img class="imagedata" src="Restaurent/Food images/fish fry.jpg">
+        ₹100
+    </div>
+
+    <div>
+        <b>Full Meels</b>
+        <img class="imagedata" src="Restaurent/Food images/meals.jpg">
+        ₹300
+    </div>
+
+    <div>
+        <b>Paneer Butter Masala</b>
+        <img class="imagedata" src="Restaurent/Food images/paneer butter masala.webp">
+        ₹200
+    </div>
+
+    <div>
+        <b>Chiken Nooduls</b>
+        <img class="imagedata" src="Restaurent/Food images/chicken noodls.webp">
+        ₹150
+    </div>
+
+    <div>
+        <b>Curd Rice</b>
+        <img class="imagedata" src="Restaurent/Food images/curd rice.jpeg">
+        ₹80
+    </div>
+
+    <div>
+        <b>Thair vada</b>
+        <img class="imagedata" src="Restaurent/Food images/thayir vada.jpg">
+        ₹120
+    </div>
+
+    <div>
+        <b>Chiken 65</b>
+        <img class="imagedata" src="Restaurent/Food images/chicken 65.jpg">
+        ₹120
+    </div>
+
+    <div>
+        <b> Tandoori Chiken </b>
+        <img class="imagedata" src="Restaurent/Food images/tandoori chicken.webp">
+        ₹220
+    </div>
+    <div>
+        <b>Chapathi </b>
+        <img class="imagedata" src="Restaurent/Food images/chapathi.png">
+        ₹120
+    </div>
+</fieldset>
+
+<center>
+    <form id="orderForm">
+        <h2>Order Now</h2>
+
+        <input type="text" id="name" placeholder="Enter Your Name">
+        <input type="text" id="food" placeholder="Enter Food Item">
+        <textarea id="address" rows="4" placeholder="Enter Address"></textarea>
+
+        <input type="submit" value="Submit Order">
+    </form>
+</center>
+
+<script>
+    const menuItems = document.querySelectorAll('.menu div');
+    const foodInput = document.getElementById('food');
+
+    menuItems.forEach(item => {
+        item.addEventListener('click', () => {
+            foodInput.value = item.querySelector('b').innerText;
+        });
+    });
+
+    document.getElementById('orderForm').addEventListener('submit', function(e){
+        e.preventDefault();
+
+        const name = document.getElementById('name').value;
+        const food = document.getElementById('food').value;
+        const address = document.getElementById('address').value;
+
+        if(name === "" || food === "" || address === ""){
+            alert("Please fill all details!");
+        } else {
+            alert(
+                "Order Confirmed 🎉\n\n" +
+                "Name: " + name + "\n" +
+                "Food: " + food + "\n" +
+                "Address: " + address
+            );
+            this.reset();
+        }
+    });
+</script>
+
+</body>
+</html>
